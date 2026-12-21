@@ -1,0 +1,11 @@
+SOFÀ PARTY — adaptació pública (pilot)
+
+1. Puja aquests fitxers a un repositori GitHub privat.
+2. Crea un Web Service Docker a Render des del repositori. Tria el pla gratuït si està disponible. No cal instal·lar Python al dispositiu dels jugadors.
+3. Configura PUBLIC_ORIGINS amb l'adreça HTTPS exacta del servei (sense barra final). Reinicia el servei.
+4. Obre l'adreça del servei a la televisió i crea una sala. Escaneja el QR amb dos mòbils.
+5. Opcional: per conservar Netlify, publica SofaParty.html com index.html i crea un fitxer _redirects amb aquesta línia (substitueix el domini pel real):
+/api/sala https://EL-TEU-SERVEI.onrender.com/api/sala 200!
+Afegeix https://cute-dasik-ceb3f9.netlify.app a PUBLIC_ORIGINS, separat per coma. Verifica que el proxy conserva Origin.
+
+Limitacions: 2–4 jugadors, fins a 100 sales en memòria, caducitat d'una hora, una sola instància del servidor. Reiniciar el servidor elimina les sales. No és encara una versió de producció auditada: cal limitar peticions per IP, provar càrrega, revisar llicències i privacitat abans de difusió massiva. Els plans gratuïts poden suspendre el servei quan no s'utilitza. No hi ha cap servei contractat.

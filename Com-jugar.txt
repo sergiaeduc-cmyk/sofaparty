@@ -1,0 +1,61 @@
+SOFÀ PARTY   ·   Especial de Nadal
+2–4 jugadors   ·   24 personatges   ·   27 jocs
+
+Extreu la carpeta sencera abans de començar.
+
+UNA SOLA PANTALLA
+
+Obre SofaParty.html amb Chrome, Edge, Firefox o Safari. No cal connexió.
+Projecta l’ordinador a la tele i prem el botó de pantalla completa. Un ratolí o una pantalla tàctil són suficients. Si el navegador ho permet, el joc desa la ronda pendent en aquest dispositiu.
+
+AMB MÒBILS O TAULETES
+
+1. Connecteu l’ordinador i els dispositius a la mateixa Wi-Fi domèstica de confiança. La connexió local és HTTP, sense xifrat. Feu servir sobrenoms. Eviteu les xarxes públiques o de convidats.
+2. A l’ordinador, obre Inicia-WiFi.py amb Python 3. No necessita paquets addicionals. Si tens Python instal·lat al Windows, també pots escriure py Inicia-WiFi.py al terminal de la carpeta. En macOS o Linux, utilitza python3 Inicia-WiFi.py.
+3. Deixa oberta la finestra del servidor. Si et demana una adreça, tria la IPv4 de l’adaptador Wi-Fi de l’ordinador. El navegador s’obrirà a l’adreça local que indica la finestra. Si no s’obre, copia l’adreça al navegador.
+4. Des de la pantalla principal de l’ordinador, prem «Connecta dispositius» i «Crea una sala». Escanegeu el QR amb un sol dispositiu i seleccioneu «Mòbil compartit», o amb un dispositiu per persona i trieu cadascú una criatura. També pot obrir l’adreça local indicada a la finestra del servidor i prémer «Entra amb codi». El codi de 10 caràcters es veu al costat del QR. Deixeu les pantalles actives. No cal registrar-vos. Amb els comandaments individuals, els participants sense dispositiu poden jugar a la tele.
+5. Premeu «Fet» a l’ordinador. És normal que els comandaments indiquin «Mira la tele» fins que arribi el torn de cada persona. Si la xarxa no deixa comunicar els dispositius, totes les proves també es poden fer a la pantalla principal.
+6. Quan acabeu, tanqueu la sala i atureu el servidor amb Ctrl+C. El servidor només comparteix el joc i conserva la sala a la memòria mentre funciona.
+
+
+PER COMENÇAR
+
+Premeu Juga ara i trieu 2, 3 o 4 jugadors. També podeu canviar el nombre de participants des de Qui juga? abans de jugar. Canvieu de personatge amb el llapis del retrat i escriviu un sobrenom. Podeu triar el Concurs de Nadal (3, 6 o 10 rondes), Per torns, A la carta o Aleatori. Jocs ràpids permet provar qualsevol minijoc. La música arrenca amb la primera pulsació; la nota musical i l’altaveu controlen música i efectes.
+
+LES 27 PROVES
+Més o menys?, Endevina el so, Què passarà ara?, Identitat secreta, Memòria impossible, Superconcurs, Radar jove, Quant val?, La bomba de neu, Zoom llampec, Què no hi encaixa?, Et conec!, Sintonitzats!, Mímica exprés, Paraules vetades, Dibuix Turbo, Deu segons, Memòria fotogràfica, Memory de Nadal, Emoji misteriós, Reflexos extrems, La pel·lícula absurda, L’aposta secreta, La resposta prohibida, Qui s’hi acosta més?, Ordena-ho i Gran final multirepte.
+Les preguntes d’actualitat i els preus de referència es van recollir el 2026; es mostren les fonts en revelar la resposta. Les preguntes, imatges, paraules i reptes se seleccionen aleatòriament d'un banc de contingut.
+
+NOU BANC DE CONTINGUT: 144 preguntes en 12 temàtiques (videojocs, fantasia i mitologia, cinema, còmics, esports, música, animals, ciència, tecnologia, món i gastronomia, creativitat i misteri/Nadal). Superconcurs combina dues temàtiques, un repte de lògica i actualitat. L’aposta secreta i el Gran final comparteixen el banc. Deu segons: 112 categories. Nous dilemes, dibuixos, paraules i títols de cinema. Les preguntes es barregen i no es repeteixen dins la mateixa ronda.
+
+COPA D’ESTELS
+Cada prova dona fins a 24 estels de base. No hi ha comodins individuals. Els punts depenen dels encerts i dels bonus automàtics. A mitja partida hi ha un regal sorpresa. Final +50% de la base, regal +3, remuntada +4 per als darrers si puntuen. Guanya qui té més estels. Empats compartits. Si enceneu els llums indicats, desbloquegeu una celebració familiar. L’objectiu s’adapta al nombre de persones i rondes. Historial registra partides, rècords i copes en el navegador principal; no se sincronitza entre dispositius.
+
+COM JUGAR TOTS ALHORA
+Marqueu A, B, C o D al vostre dispositiu o a la zona del personatge. Teclat: primer jugador 1 2 3 4; segon Q W E R; tercer A S D F; quart Z X C V. Amb un ratolí compartit, escriviu abans la vostra lletra en paper. Zoom: botons 1–4 per activar el polsador. Quant val?: estimació en euros sencers, en secret. La bomba de neu: sis mànigues amb 60 categories concretes i tres exemples vàlids a la pantalla i als comandaments. Digues una resposta que compleixi la categoria i que encara no s’hagi dit; si és incorrecta o repetida, torna-ho a provar abans de passar-la. En la modalitat canviant, cada tres passades apareix una categoria nova. Temporitzador ocult fins i tot en Sense temps. Amb tres jugadors, les parelles roten perquè tothom doni pistes i endevini. Amb dos, us passeu la bomba directament. Per a les proves per parelles, trieu una carta privada al mòbil o les categories obertes a la tele, sense tancar els ulls. Els premis de velocitat depenen de l’ordre d’arribada de respostes a l’ordinador; el mode Sense temps elimina aquest bonus als concursos.
+
+DIBUIX TURBO: Tothom té un torn per dibuixar tants conceptes com pugui. Els altres competeixen per endevinar. Amb mòbil, la carta és privada; només tele, el dibuixant tria un concepte en secret dins la categoria mostrada. Sense lletres, números, paraules ni gestos. Marqueu qui ha encertat amb el botó del seu nom; 3 estels per a l’artista i 3 per a l’encertant, màxim 24 per persona. No es valora la qualitat artística. Estils: lliure, un sol traç, traç sorpresa (el dibuix es veu a la tele si useu comandament), mà no dominant.
+MEMORY DE NADAL: 16 cartes, 8 parelles. Cada persona gira dues cartes per torn; 6 estels per parella trobada, màxim 24 per persona. El torn passa sempre. S’acaba quan es troben totes les parelles o després de 24 torns. Es pot jugar amb la pantalla o comandaments individuals.
+EMOJI MISTERIÓS: 80 enigmes: cinema, videojocs, expressions, Nadal/vida quotidiana, animals i natura, música, esports i gastronomia. Cada ronda només té una pregunta de videojocs. Cada ronda té quatre enigmes de nivell mitjà i quatre d’expert, amb quatre alternatives semblants. L’explicació es revela després de respondre. 3 estels per encert.
+MEMÒRIA FOTOGRÀFICA: 15 segons per memoritzar vuit objectes; sis preguntes de 4 estels.
+REFLEXOS EXTREMS: espera el símbol, tria la lletra corresponent en 5 segons. Setze senyals; 1 estel per encert i 1 extra al primer en vuit mànigues. Els comandaments tenen el retard de la xarxa; el teclat compartit és més equitatiu.
+LA PEL·LÍCULA ABSURDA: sis descripcions còmiques, 4 estels per encert.
+L’APOSTA SECRETA: saldo inicial de 12 estels ficticis per a la prova, quatre categories. Arrisca 1, 2 o 4 i després respon. Si encertes, suma l’aposta; si falles, resta-la. El saldo final és el resultat de la prova. No es perden estels de rondes anteriors.
+DEU SEGONS: sis torns per persona; una categoria diferent cada torn. Digues tres exemples en 10 segons. Premeu Estic a punt per iniciar el rellotge. 4 estels per categoria superada. Sense ajuda.
+RESPOSTA PROHIBIDA: torns successius; marqueu Fet només si s’ha superat la prova.
+PRESENTADOR: El micròfon de portada activa la síntesi de veu si el navegador té una veu en català; no grava àudio.
+
+Radar jove: 109 preguntes del 2020 al 2026, sis per prova (videojocs, cultura pop, esports i curiositats), amb pistes compartides i fonts després de respondre.
+
+VERSIÓ 17
+28 proves, majoritàriament de 4–6 minuts. 4 rondes: 20–25 min; 8: 40–50 min; 10: 50–65 min. La durada efectiva depèn de com de ràpid responeu i del temps que dediqueu a cada revelació.
+RULETA: entre certes rondes, gireu-la per obtenir un bonus compartit. No resta punts. ESTELS SECRETS: cada jugador té un objectiu privat del concurs, visible al seu dispositiu individual; es bonifica una sola vegada amb 4 estels. Sense dispositius, es revela quan l’assoleix o al podi.
+MÉS O MENYS: sis comparacions amb quantitat de referència; 4 estels per encert. ENDEVINA EL SO: sis recreacions sonores originals sintetitzades; es poden tornar a escoltar a la tele dues vegades; 4 estels per encert. QUÈ PASSARÀ ARA?: sis escenes animades amb una deducció correcta; 4 estels per encert. IDENTITAT SECRETA: sis personatges o conceptes; amb una pista, 4 estels, dues pistes 3, tres pistes 2. MEMÒRIA IMPOSSIBLE: sis seqüències visuals de 3 a 5 símbols; després trieu l’ordre correcte; 4 estels per encert.
+ÀUDIO: cada joc té una banda sonora original diferent. El repte de sons pausa la música perquè es pugui escoltar; la veu del presentador depèn de si hi ha una veu catalana disponible.
+
+NOVETATS V27
+S’han retirat Ruta impossible i La caixa forta de totes les seleccions. Identitat secreta: 145 identitats repartides entre sis temàtiques. A cada partida hi ha una identitat de cada grup i el navegador recorda el contingut recent. Com a mínim, les primeres 20 partides completes de la prova no repeteixen cap identitat (si no es regenera el banc i es conserva l’emmagatzematge local).
+Més preguntes de Més o menys?, més situacions de Què passarà ara?, 30 estimacions de Qui s’hi acosta més?, i 30 seqüències d’Ordena-ho. Continuen la dificultat configurable, els estels individuals i les copes.
+
+NOVETATS V28 · Catalunya i món
+S’han ampliat les 27 proves sense recuperar les eliminades. 175 identitats, 168 preguntes temàtiques, 114 preguntes de Radar Jove amb font, 96 targetes d’emojis, noves situacions, sons, paraules vetades, categories de mímica i dibuix, estimacions, comparacions i preguntes personals. Les proves visuals combinen les il·lustracions existents amb 20 pictogrames nous i 8 escenes d’objectes. Les noves cistelles de Quant val? multipliquen els preus de referència d’articles documentats.
