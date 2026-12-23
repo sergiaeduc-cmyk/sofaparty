@@ -73,3 +73,6 @@ Al menú del presentador, «Noms amb la veu original de Flaix» permet carregar 
 
 ESPECIAL DE NADAL · IMITACIÓ DEL PARE NOEL
 A l'inici de la partida i en algunes rondes sorpresa, en Flaix fa de Pare Noel amb un «Ho, ho, ho!» identificat explícitament a la pantalla. Les felicitacions personalitzades i els títols de prova continuen amb el Flaix habitual. Al menú de veu podeu activar o desactivar les sorpreses de Nadal i provar la imitació quan vulgueu.
+
+SHOWTIME · RATXES, REMUNTADES I PODI TELEVISIU (v45)
+El presentador detecta encerts consecutius reals a les proves de preguntes (3 i 5), remuntades significatives i marcadors molt ajustats, sense modificar punts ni dificultat. Si carregueu el paquet Showtime, hi haurà frases senceres personalitzades per a aquests moments. El paquet anterior encara funciona. A l'última prova del concurs només es mostren els estels d'aquella ronda; els totals finals es reserven al podi. Quan premeu «Veure la gran final», hi ha compte enrere, revelació del tercer i segon lloc quan existeixin, focus del guanyador o guanyadors en cas d'empat, veu de Flaix i focs d'artifici. Els mòbils no mostren la classificació total fins al final de la cerimònia. Podeu saltar al resultat amb un botó. Les partides ràpides d'una sola prova mantenen el seu resultat directe.
