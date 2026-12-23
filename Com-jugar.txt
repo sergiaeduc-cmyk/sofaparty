@@ -43,7 +43,7 @@ LA PEL·LÍCULA ABSURDA: sis descripcions còmiques, 4 estels per encert.
 L’APOSTA SECRETA: saldo inicial de 12 estels ficticis per a la prova, quatre categories. Arrisca 1, 2 o 4 i després respon. Si encertes, suma l’aposta; si falles, resta-la. El saldo final és el resultat de la prova. No es perden estels de rondes anteriors.
 DEU SEGONS: sis torns per persona; una categoria diferent cada torn. Digues tres exemples en 10 segons. Premeu Estic a punt per iniciar el rellotge. 4 estels per categoria superada. Sense ajuda.
 RESPOSTA PROHIBIDA: torns successius; marqueu Fet només si s’ha superat la prova.
-PRESENTADOR: El micròfon de portada activa la síntesi de veu si el navegador té una veu en català; no grava àudio.
+PRESENTADOR: El micròfon de portada activa el presentador en anglès; no grava àudio.
 
 Radar jove: 109 preguntes del 2020 al 2026, sis per prova (videojocs, cultura pop, esports i curiositats), amb pistes compartides i fonts després de respondre.
 
@@ -51,7 +51,7 @@ VERSIÓ 17
 28 proves, majoritàriament de 4–6 minuts. 4 rondes: 20–25 min; 8: 40–50 min; 10: 50–65 min. La durada efectiva depèn de com de ràpid responeu i del temps que dediqueu a cada revelació.
 RULETA: entre certes rondes, gireu-la per obtenir un bonus compartit. No resta punts. ESTELS SECRETS: cada jugador té un objectiu privat del concurs, visible al seu dispositiu individual; es bonifica una sola vegada amb 4 estels. Sense dispositius, es revela quan l’assoleix o al podi.
 MÉS O MENYS: sis comparacions amb quantitat de referència; 4 estels per encert. ENDEVINA EL SO: sis recreacions sonores originals sintetitzades; es poden tornar a escoltar a la tele dues vegades; 4 estels per encert. QUÈ PASSARÀ ARA?: sis escenes animades amb una deducció correcta; 4 estels per encert. IDENTITAT SECRETA: sis personatges o conceptes; amb una pista, 4 estels, dues pistes 3, tres pistes 2. MEMÒRIA IMPOSSIBLE: sis seqüències visuals de 3 a 5 símbols; després trieu l’ordre correcte; 4 estels per encert.
-ÀUDIO: cada joc té una banda sonora original diferent. El repte de sons pausa la música perquè es pugui escoltar; la veu del presentador depèn de si hi ha una veu catalana disponible.
+ÀUDIO: cada joc té una banda sonora original diferent. El repte de sons pausa la música perquè es pugui escoltar; el presentador en anglès funciona amb locucions enregistrades o generades al servidor.
 
 NOVETATS V27
 S’han retirat Ruta impossible i La caixa forta de totes les seleccions. Identitat secreta: 145 identitats repartides entre sis temàtiques. A cada partida hi ha una identitat de cada grup i el navegador recorda el contingut recent. Com a mínim, les primeres 20 partides completes de la prova no repeteixen cap identitat (si no es regenera el banc i es conserva l’emmagatzematge local).
@@ -68,5 +68,5 @@ A la pantalla principal premeu el micròfon «Presentador Flaix» per activar-lo
 FLAIX PERSONALITZAT
 El presentador reacciona al tipus de prova, als participants que puntuen, als canvis de líder i al guanyador o guanyadors reals. Els subtítols sempre mostren els noms de qui juga. La versió 39 pronuncia els noms i el títol de la prova sense substituir-los per un número de jugador. Consulta les novetats de noms i títols audibles més avall.
 
-FLAIX · NOMS I TÍTOLS AUDIBLES (v39)
-Ara el nom exacte de cada prova s’anuncia abans de la locució d’inici. Els noms dels personatges i els títols es troben enregistrats en català. Si escriviu un nom personalitzat, el mateix servidor de Sofà Party el sintetitza en català amb la veu Pau; no cal una veu instal·lada a la televisió ni cap servei de veu de pagament. La veu de Flaix continua fent la presentació i les reaccions en anglès. No s’utilitza el número del jugador com a substitució del nom. En mode fitxer HTML sense servidor, els noms personalitzats requereixen una veu local del navegador; els títols i noms predeterminats funcionen igualment.
+FLAIX · FRASES PERSONALITZADES EN ANGLÈS (v40)
+Les locucions originals del presentador Flaix es mantenen en anglès. Les frases personalitzades (títol del joc, encerts, canvis de líder i guanyadors) es generen íntegrament en anglès, amb els noms integrats a la frase, al mateix servidor del joc i sense serveis de veu externs de pagament. Si no hi ha connexió ni veu local, els títols disposen d’àudio anglès pregravat i es manté el subtítol amb els noms reals. No es pronuncien números de jugador en substitució del nom.

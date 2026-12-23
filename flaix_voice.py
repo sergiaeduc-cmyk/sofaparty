@@ -1,7 +1,8 @@
-"""Local, bounded Catalan speech for Sofà Party. No cloud TTS calls or text logs.
-Piper and its Pau model are obtained from their upstream sources; see Llicencies.txt.
+"""Local, bounded English speech for Sofà Party. No cloud TTS calls or text logs.
+Piper and its Joe model are obtained from their upstream sources; see Llicencies.txt.
 """
 import collections
+import dataclasses
 import hashlib
 import io
 import json
@@ -15,10 +16,10 @@ import urllib.request
 import wave
 from pathlib import Path
 
-MODEL_BASE = 'https://huggingface.co/rhasspy/piper-voices/resolve/664c651454f055ed34bd83f09e024ffbc0da09ac/ca/ca_ES/upc_pau/x_low/'
+MODEL_BASE = 'https://huggingface.co/rhasspy/piper-voices/resolve/664c651454f055ed34bd83f09e024ffbc0da09ac/en/en_US/joe/medium/'
 MODEL_FILES = {
-    'pau.onnx': ('ca_ES-upc_pau-x_low.onnx','c936a1a78b0a795af3c2422a0f2edb26303c389ff961616902ba12e26b489071'),
-    'pau.onnx.json': ('ca_ES-upc_pau-x_low.onnx.json','84f619cf957d7e58220e4a35a5175f7fef7e53b4599459b13ea1c17979c06af8'),
+    'joe.onnx': ('en_US-joe-medium.onnx','58afce0321b8d9c46d7cdf9c16500cc55a793b4220212dba6b70fb788b3baf06'),
+    'joe.onnx.json': ('en_US-joe-medium.onnx.json','aace9ca3a37dace98f9e0b691255ae3c4b50e43ab1f8d59bc4f7096053287abc'),
 }
 _model = None
 _lock = threading.BoundedSemaphore(1)
@@ -46,7 +47,7 @@ def download(directory):
             try:
                 request=urllib.request.Request(url,headers={'User-Agent':'SofaParty/1.0'})
                 with urllib.request.urlopen(request,timeout=90) as response:
-                    data=response.read(34_000_000)
+                    data=response.read(68_000_000)
                 if hashlib.sha256(data).hexdigest()!=expected:
                     raise RuntimeError('Voice asset checksum mismatch')
                 (directory/name).write_bytes(data)
@@ -71,10 +72,10 @@ def load_model(model_path):
     path=Path(model_path)
     config=PiperConfig.from_dict(json.loads(Path(str(path)+'.json').read_text()))
     voice=PiperVoice(config=config,session=ort.InferenceSession(str(path),sess_options=opts,providers=['CPUExecutionProvider']),espeak_data_dir=ESPEAK_DATA_DIR)
-    return voice, SynthesisConfig(length_scale=.92,noise_scale=.55,volume=.93)
+    return voice, SynthesisConfig(length_scale=.94,noise_scale=.55,volume=.93)
 
 
-def chunks(text, limit=44):
+def chunks(text, limit=56):
     result=[]
     for word in text.split():
         if result and len(result[-1])+len(word)+1<=limit:
@@ -90,12 +91,21 @@ def render(loaded, text):
     # Bound neural sequence length even for a long list of tied players.
     with wave.open(output,'wb') as out:
         out.setnchannels(1);out.setsampwidth(2);out.setframerate(voice.config.sample_rate)
-        for i, part in enumerate(chunks(clean_text(text))):
+        clean=clean_text(text)
+        # Game-show reveal: stretch the introduction, hold the suspense, then say
+        # the name with the same voice inside one WAV. Other lines use normal pacing.
+        if '...' in clean and clean.lower().startswith(('and the winner','and the champion',"it's a tie")):
+            prefix, rest=clean.split('...',1)
+            parts=[(prefix.strip()+'...',dataclasses.replace(config,length_scale=1.18),0)]
+            parts.extend((part,config,550 if j==0 else 85) for j,part in enumerate(chunks(rest.strip())))
+        else:
+            parts=[(part,config,85 if i else 0) for i,part in enumerate(chunks(clean))]
+        for part, speech_config, gap in parts:
             part_buffer=io.BytesIO()
             with wave.open(part_buffer,'wb') as wav:
-                voice.synthesize_wav(part,wav,syn_config=config)
+                voice.synthesize_wav(part,wav,syn_config=speech_config)
             with wave.open(io.BytesIO(part_buffer.getvalue()),'rb') as wav:
-                if i: out.writeframes(b'\0\0' * (wav.getframerate()//12))
+                if gap: out.writeframes(b'\0\0' * (wav.getframerate()*gap//1000))
                 out.writeframes(wav.readframes(wav.getnframes()))
     return output.getvalue()
 
@@ -115,7 +125,7 @@ def say(value):
     try:
         if _model is None: _model=load_model(path)
         audio=render(_model,text)
-        if not 44<len(audio)<=900_000: raise RuntimeError('invalid audio')
+        if not 44<len(audio)<=1_000_000: raise RuntimeError('invalid audio')
         return audio
     finally:
         _lock.release()
