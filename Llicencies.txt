@@ -495,3 +495,8 @@ Especial de Nadal v44: salutacions i imitacions de Pare Noel creades amb Chatter
 Showtime v45: noves locucions de ratxes, remuntades, duels i podi sintetitzades amb Chatterbox Nano a partir del personatge sintètic original, amb els mateixos models i llicències descrits més amunt. Les frases amb noms personals són exclusivament al paquet privat i no formen part del repositori públic.
 
 Retocs v47: il·lustracions vectorials de lògica visual originals creades per al joc. Tres celebracions i vuit intervencions festives sintetitzades amb Chatterbox Nano a partir del personatge sintètic original, amb la mateixa llicència indicada a v43; la imitació de Pare Noel és un personatge fictici amb transformació de to i velocitat. Les quatre locucions personals noves només són al paquet privat i no es publiquen al repositori.
+
+Criatures sorpresa v48: nou personatges vectorials originals, amb moviment CSS i expressions animades, dissenyats per a Sofà Party. No utilitzen serveis ni imatges externes.
+Les locucions de noms amb pronunciació revisada de v48 són personals i només s'han lliurat al paquet privat; s'ha utilitzat el mateix model i personatge sintètic de Flaix.
+
+Cinc intervencions festives de v48 sintetitzades amb Chatterbox Nano a partir del personatge sintètic original, amb la mateixa transformació de to i velocitat que les anteriors.
