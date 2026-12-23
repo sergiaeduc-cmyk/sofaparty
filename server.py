@@ -9,6 +9,7 @@ import socket
 import threading
 import time
 import webbrowser
+import flaix_voice
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
 
@@ -135,10 +136,25 @@ class Party(BaseHTTPRequestHandler):
         else:
             self.send_error(404)
     def do_POST(self):
-        if (not self.allowed() or self.path!='/api/sala' or
+        if (not self.allowed() or self.path not in ('/api/sala','/api/flaix-voice') or
           self.headers.get('Origin') not in self.server.origins or
           self.headers.get_content_type()!='application/json'):
             self.send_error(403)
+            return
+        if self.path=='/api/flaix-voice':
+            try:
+                size=int(self.headers.get('Content-Length',0))
+                if not 0<size<=1024: raise ValueError()
+                data=json.loads(self.rfile.read(size))
+                if not isinstance(data,dict) or set(data)!={'text'}: raise ValueError()
+                audio=flaix_voice.say(data['text'])
+                self.reply(audio,'audio/wav')
+            except (ValueError,TypeError,KeyError,RecursionError):
+                self.reply(b'{"error":"Text incorrecte"}',status=400)
+            except BlockingIOError:
+                self.reply(b'{"error":"Veu ocupada"}',status=429)
+            except Exception:
+                self.reply(b'{"error":"Veu no disponible"}',status=503)
             return
         try:
             size=int(self.headers.get('Content-Length',0))

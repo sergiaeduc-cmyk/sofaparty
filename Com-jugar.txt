@@ -66,4 +66,7 @@ A la pantalla principal premeu el micròfon «Presentador Flaix» per activar-lo
 
 
 FLAIX PERSONALITZAT
-El presentador reacciona al tipus de prova, als participants que puntuen, als canvis de líder i al guanyador o guanyadors reals. Els subtítols sempre mostren els noms de qui juga. Si la televisió o el navegador té veu local, també pronuncia els noms i el títol de la prova; en cas contrari utilitza els números de jugador disponibles a la veu original. Les locucions de noms no es trameten a cap servei extern.
+El presentador reacciona al tipus de prova, als participants que puntuen, als canvis de líder i al guanyador o guanyadors reals. Els subtítols sempre mostren els noms de qui juga. La versió 39 pronuncia els noms i el títol de la prova sense substituir-los per un número de jugador. Consulta les novetats de noms i títols audibles més avall.
+
+FLAIX · NOMS I TÍTOLS AUDIBLES (v39)
+Ara el nom exacte de cada prova s’anuncia abans de la locució d’inici. Els noms dels personatges i els títols es troben enregistrats en català. Si escriviu un nom personalitzat, el mateix servidor de Sofà Party el sintetitza en català amb la veu Pau; no cal una veu instal·lada a la televisió ni cap servei de veu de pagament. La veu de Flaix continua fent la presentació i les reaccions en anglès. No s’utilitza el número del jugador com a substitució del nom. En mode fitxer HTML sense servidor, els noms personalitzats requereixen una veu local del navegador; els títols i noms predeterminats funcionen igualment.
