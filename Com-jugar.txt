@@ -68,5 +68,5 @@ A la pantalla principal premeu el micròfon «Presentador Flaix» per activar-lo
 FLAIX PERSONALITZAT
 El presentador reacciona al tipus de prova, als participants que puntuen, als canvis de líder i al guanyador o guanyadors reals. Els subtítols sempre mostren els noms de qui juga. La versió 39 pronuncia els noms i el títol de la prova sense substituir-los per un número de jugador. Consulta les novetats de noms i títols audibles més avall.
 
-FLAIX · FRASES PERSONALITZADES EN ANGLÈS (v40)
-Les locucions originals del presentador Flaix es mantenen en anglès. Les frases personalitzades (títol del joc, encerts, canvis de líder i guanyadors) es generen íntegrament en anglès, amb els noms integrats a la frase, al mateix servidor del joc i sense serveis de veu externs de pagament. Si no hi ha connexió ni veu local, els títols disposen d’àudio anglès pregravat i es manté el subtítol amb els noms reals. No es pronuncien números de jugador en substitució del nom.
+FLAIX · SHOWTIME ORIGINAL + NOMS EN ANGLÈS (v41)
+La veu teatral original del presentador Flaix anuncia totes les proves, encerts, canvis de líder i guanyadors. Els noms i títols s’insereixen com a fragments breus en anglès, amb la veu complementària quan cal. Els 42 títols i els 24 personatges inclosos tenen nom pregravat; els noms lliures es generen al servidor sense serveis de pagament. Si un nom no es pot sintetitzar, es conserva el subtítol amb el nom real; mai no es diu el número del jugador.
