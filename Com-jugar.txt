@@ -63,3 +63,7 @@ S’han ampliat les 27 proves sense recuperar les eliminades. 175 identitats, 16
 
 PRESENTADOR FLAIX · SHOWTIME!
 A la pantalla principal premeu el micròfon «Presentador Flaix» per activar-lo, silenciar-lo o provar l’obertura, una celebració i la gran final. La veu és en anglès senzill amb subtítols en català. Les locucions estan integrades en el joc: no cal cap compte, connexió a un servei de veu ni crèdits. Només se sent a la pantalla de la tele. Les fanfares, el redoblament i els aplaudiments es controlen amb el botó independent d’efectes sonors. Les veus i sons es cancel·len quan comença un repte nou.
+
+
+FLAIX PERSONALITZAT
+El presentador reacciona al tipus de prova, als participants que puntuen, als canvis de líder i al guanyador o guanyadors reals. Els subtítols sempre mostren els noms de qui juga. Si la televisió o el navegador té veu local, també pronuncia els noms i el títol de la prova; en cas contrari utilitza els números de jugador disponibles a la veu original. Les locucions de noms no es trameten a cap servei extern.

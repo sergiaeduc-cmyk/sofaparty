@@ -477,3 +477,5 @@ SOFTWARE.
 
 
 Veu Flaix Showtime (v37): locucions originals en anglès generades localment amb Chatterbox TTS i Chatterbox Nano de Resemble AI (MIT, https://github.com/resemble-ai/chatterbox; https://huggingface.co/ResembleAI/chatterbox), condicionada amb una veu genèrica sintètica de Kokoro-82M (Apache-2.0, https://huggingface.co/hexgrad/Kokoro-82M). Efectes sonors originals de síntesi digital. No hi ha cap servei extern de veu durant el joc.
+
+Flaix Personalitzat (v38): noves locucions de context i números de jugador generades amb el mateix model i referència sintètica originals; la pronúncia dels noms personalitzats utilitza exclusivament la síntesi local del dispositiu, si n’hi ha.
