@@ -493,3 +493,5 @@ Flaix Natural (v43): s'han eliminat les veus de substitució del joc, inclosos e
 Especial de Nadal v44: salutacions i imitacions de Pare Noel creades amb Chatterbox Nano a partir del personatge sintètic original, amb transformació de to i velocitat per obtenir una interpretació greu i festiva. És una imitació fictícia, no una gravació d'una persona real.
 
 Showtime v45: noves locucions de ratxes, remuntades, duels i podi sintetitzades amb Chatterbox Nano a partir del personatge sintètic original, amb els mateixos models i llicències descrits més amunt. Les frases amb noms personals són exclusivament al paquet privat i no formen part del repositori públic.
+
+Retocs v47: il·lustracions vectorials de lògica visual originals creades per al joc. Tres celebracions i vuit intervencions festives sintetitzades amb Chatterbox Nano a partir del personatge sintètic original, amb la mateixa llicència indicada a v43; la imitació de Pare Noel és un personatge fictici amb transformació de to i velocitat. Les quatre locucions personals noves només són al paquet privat i no es publiquen al repositori.
