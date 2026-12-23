@@ -20,6 +20,10 @@ SHARED_SEAT = MAX_PLAYERS
 SEAT_COUNT = MAX_PLAYERS + 1
 rooms = {}
 mutex = threading.Lock()
+pack_slots = {}
+PACK_MAX_BYTES = 1520000
+PACK_TTL = 300
+PACK_MAX_SLOTS = 12
 
 def private(ip):
     try:
@@ -116,6 +120,34 @@ def move(q, local=False):
     filtered['mission']=view.get('missionCards',[])[player] if player is not None and player<len(view.get('missionCards',[])) else ''
     return filtered
 
+def pack_move(q):
+    # Only encrypted blobs are handled. The decryption key stays in the QR fragment.
+    if not isinstance(q,dict):raise ValueError()
+    now=time.monotonic()
+    for key in list(pack_slots):
+        if pack_slots[key]['expiry']<now:del pack_slots[key]
+    token=q.get('token');op=q.get('op')
+    if not isinstance(token,str) or not re.fullmatch('[a-f0-9]{32}',token):raise ValueError()
+    if op=='open' and set(q)=={'token','op'}:
+        if token in pack_slots or len(pack_slots)>=PACK_MAX_SLOTS:raise ValueError()
+        pack_slots[token]={'expiry':now+PACK_TTL,'payload':None}
+        return {'ok':1}
+    slot=pack_slots.get(token)
+    if not slot:raise ValueError()
+    if op=='send' and set(q)=={'token','op','payload'}:
+        payload=q['payload']
+        if slot['payload'] is not None or not isinstance(payload,str) or not 40<=len(payload)<=1500000 or not re.fullmatch('[A-Za-z0-9+/]+={0,2}',payload):raise ValueError()
+        slot['payload']=payload
+        return {'ok':1}
+    if op=='poll' and set(q)=={'token','op'}:
+        payload=slot['payload']
+        if payload:del pack_slots[token]
+        return {'payload':payload}
+    if op=='cancel' and set(q)=={'token','op'}:
+        del pack_slots[token]
+        return {'ok':1}
+    raise ValueError()
+
 class Party(BaseHTTPRequestHandler):
     def log_message(self,*args):
         pass
@@ -136,10 +168,20 @@ class Party(BaseHTTPRequestHandler):
         else:
             self.send_error(404)
     def do_POST(self):
-        if (not self.allowed() or self.path not in ('/api/sala','/api/flaix-voice') or
+        if (not self.allowed() or self.path not in ('/api/sala','/api/flaix-voice','/api/flaix-pack') or
           self.headers.get('Origin') not in self.server.origins or
           self.headers.get_content_type()!='application/json'):
             self.send_error(403)
+            return
+        if self.path=='/api/flaix-pack':
+            try:
+                size=int(self.headers.get('Content-Length',0))
+                if not 0<size<=PACK_MAX_BYTES:raise ValueError()
+                data=json.loads(self.rfile.read(size))
+                with mutex:answer=pack_move(data)
+                self.reply(json.dumps(answer).encode())
+            except (ValueError,TypeError,KeyError,RecursionError):
+                self.reply(b'{"error":"Pack unavailable"}',status=400)
             return
         if self.path=='/api/flaix-voice':
             try:

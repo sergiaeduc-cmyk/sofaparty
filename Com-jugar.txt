@@ -70,3 +70,6 @@ El presentador reacciona al tipus de prova, als participants que puntuen, als ca
 
 FLAIX · SHOWTIME ORIGINAL + NOMS EN ANGLÈS (v41)
 La veu teatral original del presentador Flaix anuncia totes les proves, encerts, canvis de líder i guanyadors. Els noms i títols s’insereixen com a fragments breus en anglès, amb la veu complementària quan cal. Els 42 títols i els 24 personatges inclosos tenen nom pregravat; els noms lliures es generen al servidor sense serveis de pagament. Si un nom no es pot sintetitzar, es conserva el subtítol amb el nom real; mai no es diu el número del jugador.
+
+PAQUET PRIVAT DE VEU FLAIX ORIGINAL (v42)
+Al menú del presentador, «Noms amb la veu original de Flaix» permet carregar un fitxer JSON de veu preparat prèviament. Si tens el fitxer al mòbil i jugues al televisor, escull «Carrega des del mòbil (QR)», escaneja el codi i selecciona el fitxer al mòbil. El paquet es transfereix xifrat, es guarda només al navegador de la pantalla de joc i no es publica al repositori. Clica «Posa els noms del paquet als jugadors» per configurar la llista, o escriu els noms normalment. Eliminar el paquet de la pantalla és possible des del mateix menú. Els noms inclosos s'anuncien amb les locucions originals del presentador; per a noms que no hi són, continua disponible la veu anglesa complementària.
