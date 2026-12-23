@@ -9,7 +9,6 @@ import socket
 import threading
 import time
 import webbrowser
-import flaix_voice
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
 
@@ -21,7 +20,7 @@ SEAT_COUNT = MAX_PLAYERS + 1
 rooms = {}
 mutex = threading.Lock()
 pack_slots = {}
-PACK_MAX_BYTES = 1520000
+PACK_MAX_BYTES = 2180000
 PACK_TTL = 300
 PACK_MAX_SLOTS = 12
 
@@ -136,7 +135,7 @@ def pack_move(q):
     if not slot:raise ValueError()
     if op=='send' and set(q)=={'token','op','payload'}:
         payload=q['payload']
-        if slot['payload'] is not None or not isinstance(payload,str) or not 40<=len(payload)<=1500000 or not re.fullmatch('[A-Za-z0-9+/]+={0,2}',payload):raise ValueError()
+        if slot['payload'] is not None or not isinstance(payload,str) or not 40<=len(payload)<=2160000 or not re.fullmatch('[A-Za-z0-9+/]+={0,2}',payload):raise ValueError()
         slot['payload']=payload
         return {'ok':1}
     if op=='poll' and set(q)=={'token','op'}:
@@ -168,7 +167,7 @@ class Party(BaseHTTPRequestHandler):
         else:
             self.send_error(404)
     def do_POST(self):
-        if (not self.allowed() or self.path not in ('/api/sala','/api/flaix-voice','/api/flaix-pack') or
+        if (not self.allowed() or self.path not in ('/api/sala','/api/flaix-pack') or
           self.headers.get('Origin') not in self.server.origins or
           self.headers.get_content_type()!='application/json'):
             self.send_error(403)
@@ -182,21 +181,6 @@ class Party(BaseHTTPRequestHandler):
                 self.reply(json.dumps(answer).encode())
             except (ValueError,TypeError,KeyError,RecursionError):
                 self.reply(b'{"error":"Pack unavailable"}',status=400)
-            return
-        if self.path=='/api/flaix-voice':
-            try:
-                size=int(self.headers.get('Content-Length',0))
-                if not 0<size<=1024: raise ValueError()
-                data=json.loads(self.rfile.read(size))
-                if not isinstance(data,dict) or set(data)!={'text'}: raise ValueError()
-                audio=flaix_voice.say(data['text'])
-                self.reply(audio,'audio/wav')
-            except (ValueError,TypeError,KeyError,RecursionError):
-                self.reply(b'{"error":"Text incorrecte"}',status=400)
-            except BlockingIOError:
-                self.reply(b'{"error":"Veu ocupada"}',status=429)
-            except Exception:
-                self.reply(b'{"error":"Veu no disponible"}',status=503)
             return
         try:
             size=int(self.headers.get('Content-Length',0))

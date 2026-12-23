@@ -487,3 +487,7 @@ Flaix English Phrases (v40): Piper TTS (GPL-3.0; https://github.com/OHF-Voice/pi
 Flaix Showtime Original v41: es manté íntegra la veu original de Flaix (38 locucions Chatterbox / Nano i 7 efectes). Només els noms i títols anglesos s’insereixen utilitzant la veu complementària Joe de Piper, segons les llicències indicades més amunt.
 
 Flaix Private Pack (v42): el menú permet carregar localment locucions personals preenregistrades amb el personatge sintètic Flaix. Cap fitxer personal no és part del codi públic. Els paquets enviats per QR utilitzen xifrat AES-GCM al navegador i una sessió efímera d'un sol ús al servidor. Els models de les locucions es mantenen els descrits a les versions anteriors.
+
+Flaix Natural (v43): s'han eliminat les veus de substitució del joc, inclosos els títols Piper i la síntesi al servidor. Els 27 títols jugables i les noves frases dels paquets privats s'han generat amb Chatterbox Nano de Resemble AI (MIT, https://github.com/resemble-ai/chatterbox; https://huggingface.co/ResembleAI/chatterbox-nano, revisió 71ccd1d0081b430592cea481f4307e764e07bc64), condicionat amb les locucions sintètiques originals de Flaix. Es conserva el marcatge d'origen del model. Els paquets personals no es publiquen al repositori públic.
+
+Especial de Nadal v44: salutacions i imitacions de Pare Noel creades amb Chatterbox Nano a partir del personatge sintètic original, amb transformació de to i velocitat per obtenir una interpretació greu i festiva. És una imitació fictícia, no una gravació d'una persona real.
