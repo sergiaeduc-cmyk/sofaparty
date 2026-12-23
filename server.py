@@ -14,6 +14,9 @@ from urllib.parse import urlsplit
 
 GAME = Path(__file__).with_name('SofaParty.html').read_bytes()
 NETWORKS = [ipaddress.ip_network(n) for n in ('192.168.0.0/16','10.0.0.0/8','172.16.0.0/12')]
+MIN_PLAYERS, MAX_PLAYERS = 2, 8
+SHARED_SEAT = MAX_PLAYERS
+SEAT_COUNT = MAX_PLAYERS + 1
 rooms = {}
 mutex = threading.Lock()
 
@@ -23,6 +26,25 @@ def private(ip):
     except ValueError:
         return False
 
+def validate_view(view):
+    if not isinstance(view, dict):
+        raise ValueError()
+    people = view.get('people')
+    if not isinstance(people, list) or not MIN_PLAYERS <= len(people) <= MAX_PLAYERS:
+        raise ValueError()
+    count = len(people)
+    if any(not isinstance(p, dict) or type(p.get('face')) != int or not 0 <= p['face'] < 24
+           or not isinstance(p.get('name'), str) or len(p['name']) > 80 for p in people):
+        raise ValueError()
+    cards, missions = view.get('cards'), view.get('missionCards', [])
+    active = view.get('active')
+    if (not isinstance(cards, list) or len(cards) != count or
+        not isinstance(missions, list) or len(missions) not in (0, count) or
+        type(active) != int or active not in range(-2, count) or
+        not isinstance(view.get('phase'), str) or 'stamp' not in view):
+        raise ValueError()
+    return count
+
 def move(q, local=False):
     now = time.monotonic()
     op, key, room, n = (q.get(k) for k in ('op','key','room','n'))
@@ -31,15 +53,14 @@ def move(q, local=False):
     for expired in [r for r,g in rooms.items() if now-g['time']>3600]:
         del rooms[expired]
     if op=='open' and local:
-        if len(q.get('view',{}).get('people',[])) not in (2,3,4):
-            raise ValueError()
+        validate_view(q.get('view'))
         if room in rooms:
             if not hmac.compare_digest(rooms[room]['owner'],key):
                 raise ValueError()
             return dict(taken=[bool(x and now-x[1]<18) for x in rooms[room]['seats']],batch=list(rooms[room]['queue']))
         if len(rooms)>=100:
             return {'error':'Servidor ple. Torna-ho a provar més tard.'}
-        rooms[room] = dict(owner=key, view=q['view'], seats=[None]*5, queue=[], idx=0, time=now)
+        rooms[room] = dict(owner=key, view=q['view'], seats=[None]*SEAT_COUNT, queue=[], idx=0, time=now)
     game=rooms.get(room)
     if not game or now-game['time']>3600:
         return {'error':'Sala tancada. Torna a escanejar el codi QR.'}
@@ -51,10 +72,10 @@ def move(q, local=False):
         if op=='close':
             del rooms[room]
             return {'ok':1}
-        if len(q.get('view',{}).get('people',[])) in (2,3,4):
+        if 'view' in q:
+            count=validate_view(q['view'])
             game['view']=q['view']
-            count=len(q['view']['people'])
-            for i in range(count,4):
+            for i in range(count,MAX_PLAYERS):
                 seats[i]=None
                 taken[i]=False
             game['queue']=[x for x in game['queue'] if x['n']<count]
@@ -66,13 +87,13 @@ def move(q, local=False):
         return {'error':'La tele no respon.'}
     if op=='list':
         return dict(people=view['people'],taken=taken)
-    if type(n)!=int or n not in range(5):
+    if type(n)!=int or n not in range(SEAT_COUNT):
         raise ValueError()
-    if op!='exit' and (any(taken[:4]) if n==4 else taken[4]):
+    if op!='exit' and (any(taken[:MAX_PLAYERS]) if n==SHARED_SEAT else taken[SHARED_SEAT]):
         return {'error':'Ja hi ha un comandament en un altre mode. Torna a triar.'}
-    if n!=4 and n>=len(view['people']):
+    if n!=SHARED_SEAT and n>=len(view['people']):
         return {'error':'Plaça no disponible. Tria un altre personatge.'}
-    shared=n==4
+    shared=n==SHARED_SEAT
     can_share=shared and view['active'] in range(len(view['people'])) and view['phase'] in ('secret','act','hidden')
     player=(view['active'] if can_share else None) if shared else n
     if (taken[n] or op!='join') and (not seats[n] or seats[n][0]!=key):

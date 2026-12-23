@@ -1,5 +1,5 @@
 SOFÀ PARTY   ·   Especial de Nadal
-2–4 jugadors   ·   24 personatges   ·   27 jocs
+2–8 jugadors   ·   24 personatges   ·   27 jocs
 
 Extreu la carpeta sencera abans de començar.
 
@@ -20,7 +20,7 @@ AMB MÒBILS O TAULETES
 
 PER COMENÇAR
 
-Premeu Juga ara i trieu 2, 3 o 4 jugadors. També podeu canviar el nombre de participants des de Qui juga? abans de jugar. Canvieu de personatge amb el llapis del retrat i escriviu un sobrenom. Podeu triar el Concurs de Nadal (3, 6 o 10 rondes), Per torns, A la carta o Aleatori. Jocs ràpids permet provar qualsevol minijoc. La música arrenca amb la primera pulsació; la nota musical i l’altaveu controlen música i efectes.
+Premeu Juga ara i trieu entre 2 i 8 jugadors. També podeu canviar el nombre de participants des de Qui juga? abans de jugar. Canvieu de personatge amb el llapis del retrat i escriviu un sobrenom. Podeu triar el Concurs de Nadal (3, 6 o 10 rondes), Per torns, A la carta o Aleatori. Jocs ràpids permet provar els minijocs compatibles amb el grup. Amb 5–8 jugadors hi ha 22 proves; les de parelles i alguns torns llargs es reserven per a grups més petits. La música arrenca amb la primera pulsació; la nota musical i l’altaveu controlen música i efectes.
 
 LES 27 PROVES
 Més o menys?, Endevina el so, Què passarà ara?, Identitat secreta, Memòria impossible, Superconcurs, Radar jove, Quant val?, La bomba de neu, Zoom llampec, Què no hi encaixa?, Et conec!, Sintonitzats!, Mímica exprés, Paraules vetades, Dibuix Turbo, Deu segons, Memòria fotogràfica, Memory de Nadal, Emoji misteriós, Reflexos extrems, La pel·lícula absurda, L’aposta secreta, La resposta prohibida, Qui s’hi acosta més?, Ordena-ho i Gran final multirepte.
@@ -59,3 +59,7 @@ Més preguntes de Més o menys?, més situacions de Què passarà ara?, 30 estim
 
 NOVETATS V28 · Catalunya i món
 S’han ampliat les 27 proves sense recuperar les eliminades. 175 identitats, 168 preguntes temàtiques, 114 preguntes de Radar Jove amb font, 96 targetes d’emojis, noves situacions, sons, paraules vetades, categories de mímica i dibuix, estimacions, comparacions i preguntes personals. Les proves visuals combinen les il·lustracions existents amb 20 pictogrames nous i 8 escenes d’objectes. Les noves cistelles de Quant val? multipliquen els preus de referència d’articles documentats.
+
+
+PRESENTADOR FLAIX · SHOWTIME!
+A la pantalla principal premeu el micròfon «Presentador Flaix» per activar-lo, silenciar-lo o provar l’obertura, una celebració i la gran final. La veu és en anglès senzill amb subtítols en català. Les locucions estan integrades en el joc: no cal cap compte, connexió a un servei de veu ni crèdits. Només se sent a la pantalla de la tele. Les fanfares, el redoblament i els aplaudiments es controlen amb el botó independent d’efectes sonors. Les veus i sons es cancel·len quan comença un repte nou.
