@@ -500,3 +500,7 @@ Criatures sorpresa v48: nou personatges vectorials originals, amb moviment CSS i
 Les locucions de noms amb pronunciació revisada de v48 són personals i només s'han lliurat al paquet privat; s'ha utilitzat el mateix model i personatge sintètic de Flaix.
 
 Cinc intervencions festives de v48 sintetitzades amb Chatterbox Nano a partir del personatge sintètic original, amb la mateixa transformació de to i velocitat que les anteriors.
+
+Pare Noel v50: 17 intervencions noves creades amb Chatterbox Nano a partir del personatge sintètic de Pare Noel. Equalització i normalització suau amb FFmpeg sense canvi de to o velocitat del resultat. Cap nova veu real ni fitxer privat.
+
+Desfilada i regals v51: vuit interpretacions festives vectorials originals creades per a Sofà Party, incloent personatges d'estètica de videojoc i trineu amb rens animats; no s'han incorporat imatges ni sons oficials externs. La capsa, els efectes i la interfície de regals són recursos originals del joc. Les dues locucions de regals del Pare Noel s'han creat amb Chatterbox Nano a partir del personatge sintètic existent. Les rialles noves s'han sintetitzat i editat únicament en el ritme i la dinàmica, sense substituir en Flaix ni publicar informació personal.

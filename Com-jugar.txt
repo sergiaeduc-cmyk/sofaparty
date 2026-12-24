@@ -90,3 +90,11 @@ Nou personatges originals (follet amb ullera i barret de Nadal, alienígena, pin
 El paquet privat amb la pronunciació revisada dels noms és compatible amb la mateixa eina de càrrega QR. Les locucions continuen en anglès, amb els noms adaptats fonèticament al català. No s'inclouen al codi públic.
 
 En Pare Noel incorpora cinc noves frases amb un «Ho, ho, ho!» ben festiu, i la primera obertura de l'edició nova estrena «Christmas is coming!». Després les noves frases es barregen amb les anteriors segons l'ocasió.
+
+PARE NOEL · VEU DE NADAL (v50)
+S'han refet les 17 locucions de Pare Noel amb una interpretació càlida i riallera i un ritme més viu. Cada intervenció continua identificada com a Pare Noel; la primera salutació és «Ho, ho, ho! Christmas is coming!». En Flaix, els noms, les proves i els efectes no canvien.
+
+DESFILADA DE NADAL I REGALS SORPRESA (v51)
+Hi ha 17 criatures animades, amb vuit interpretacions festives noves: un eriçó corredor, un ratolí elèctric, un alienígena blau, un pilot verd, un dinosaure, una princesa de gel, un grunyó verd i el trineu del Pare Noel tirat per dos rens que galopen. Les animacions respecten els mateixos moments segurs i es poden desactivar des del menú del presentador.
+A mig concurs, hi ha un sac màgic de Nadal. Cada jugador obre, per torns, una capsa amb una recompensa única i aleatòria d'1 a 3 estels. Es pot tocar la capsa a la tele o el botó del comandament individual; en mode compartit s'obre a la tele. Es poden ometre tots els regals abans d'obrir-ne el primer. Els estels s'afegeixen una sola vegada, es desen en reprendre la partida i compten en la classificació total. Les proves, els temporitzadors i la ruleta habitual no canvien.
+El Pare Noel anuncia el repartiment i celebra el final dels regals si el so i la veu nadalenca estan activats. En Flaix i el paquet privat de noms no canvien.
