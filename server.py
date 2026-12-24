@@ -20,7 +20,7 @@ SEAT_COUNT = MAX_PLAYERS + 1
 rooms = {}
 mutex = threading.Lock()
 pack_slots = {}
-PACK_MAX_BYTES = 2180000
+PACK_MAX_BYTES = 3800000
 PACK_TTL = 300
 PACK_MAX_SLOTS = 12
 
@@ -135,7 +135,7 @@ def pack_move(q):
     if not slot:raise ValueError()
     if op=='send' and set(q)=={'token','op','payload'}:
         payload=q['payload']
-        if slot['payload'] is not None or not isinstance(payload,str) or not 40<=len(payload)<=2160000 or not re.fullmatch('[A-Za-z0-9+/]+={0,2}',payload):raise ValueError()
+        if slot['payload'] is not None or not isinstance(payload,str) or not 40<=len(payload)<=3760000 or not re.fullmatch('[A-Za-z0-9+/]+={0,2}',payload):raise ValueError()
         slot['payload']=payload
         return {'ok':1}
     if op=='poll' and set(q)=={'token','op'}:
